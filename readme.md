@@ -2,7 +2,7 @@
 
 **Nombre:** Ian  
 **Apellido:** Schlajter  
-**Comisión:** [tu código de comisión]
+**Comisión:** K1027
 
 ## Versión de g++
 Apple clang version 21.0.0 (clang-2100.0.123.102)
